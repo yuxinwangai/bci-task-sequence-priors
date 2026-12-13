@@ -1,0 +1,7 @@
+condition,regime,metric,contrast,n,mean,low,high
+MI,all_slots,BA,joint minus joint_shuffled slot1,103,-0.0020988302420341,-0.0218184852835945,0.0174876288423011
+MI,all_slots,BA,joint minus joint_shuffled slot2,103,0.0332093964953759,0.016342401171945,0.0503916295527874
+MI,all_slots,BA,joint minus joint_shuffled interaction,103,0.03530822673741,0.0071858132250229,0.0627358395657581
+MI,all_slots,gain_bits,joint minus joint_shuffled slot1,103,0.0017113838755033,-0.0244179955801645,0.0290425875038916
+MI,all_slots,gain_bits,joint minus joint_shuffled slot2,103,0.098360210865655,0.0683323310614419,0.1300351054092792
+MI,all_slots,gain_bits,joint minus joint_shuffled interaction,103,0.0966488269901517,0.0581291800445712,0.1363537349617928

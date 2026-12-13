@@ -1,0 +1,7 @@
+﻿Cohort / metric,n,Positive / negative,Mean,Median,Leave-one-out mean range
+PhysioNet / bits,103,70 / 33,0.0726,0.0549,0.0673 to 0.0793
+PhysioNet / BA (pp),103,69 / 34,4.8725,5.9091,4.4732 to 5.2432
+Pan2023 / bits,14,13 / 1,0.0837,0.0699,0.0771 to 0.0954
+Pan2023 / BA (pp),14,12 / 2,6.5964,7.3293,6.0607 to 7.3116
+BCI_IV_2b / bits,9,6 / 3,0.0223,0.0193,0.0079 to 0.0295
+BCI_IV_2b / BA (pp),9,3 / 6,0.3542,-0.8382,-0.4045 to 0.6820

@@ -1,0 +1,15 @@
+Dataset / phase,Accession,Participants,Records,Released cues,Order evidence
+PhysioNet,EEGMMIDB v1.0.0,106,317,"4,438",Source EDF chronology
+Acute stroke (Liu2024),nm000158,46,46,"1,840",Alternating protocol; converted events
+Dreyer2023,nm000250,87,515,"20,600",Released events
+Brandl2020,nm000329,16,106,"7,632",Released events
+OpenBMI (online),nm000338,54,107,"10,700",Released events
+OpenBMI (calibration),nm000338,54,108,"10,800",MAT labels/times checked
+BCI Competition IV 2b,nm000135,9,36,"5,160",Released events; screening GDF checked separately
+Cho2017,nm000245,46,46,"9,200",Class-grouped storage
+Leeuwis2021,nm000327,55,193,"7,720",Original order unresolved
+Pan2023,nm000291,13,26,"3,120",Original order unresolved
+Guttmann-Flury2025,nm000265,31,112,"4,480",MI scope unresolved
+GrosseWentrup2009,nm000145,10,10,"3,000",Original order unresolved
+MI-labelled subset (10),,442,"1,510","84,210",Excludes scope-unresolved release
+Full audit (11),,473,"1,622","88,690",Includes scope-unresolved release

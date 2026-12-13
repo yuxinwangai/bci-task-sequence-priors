@@ -1,0 +1,9 @@
+dataset,name,version,nominal_subjects,listed_files,files_read,subjects_read,eligible_blocks,eligible_subjects,listing_route,status
+nm000135,BNCI2014_004,v1.1.0,9,45,40,9,36,9,version_manifest,event_analysis_available
+nm000245,Cho2017,v1.0.2,52,52,49,49,46,46,version_manifest,event_analysis_available
+nm000327,Leeuwis2021,v1.0.0,55,220,193,55,193,55,version_manifest,event_analysis_available
+nm000291,Pan2023,v1.0.0,14,28,26,13,26,13,version_manifest,event_analysis_available
+nm000306,Jia2019,v1.0.0,15,0,0,0,0,0,,no_evaluable_event_blocks
+nm000265,GuttmannFlury2025,v1.0.3,31,126,112,31,112,31,version_manifest,event_analysis_available
+nm000315,Shin2022,v1.0.0,10,0,0,0,0,0,,no_evaluable_event_blocks
+nm000145,GrosseWentrup2009,v1.0.1,10,10,10,10,10,10,version_manifest,event_analysis_available

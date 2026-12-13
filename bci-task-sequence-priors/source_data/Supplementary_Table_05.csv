@@ -1,0 +1,4 @@
+﻿Cohort,Fits,"Mean retained (train), %","Mean retained (test), %","Test range, %"
+PhysioNet,30,15.38,16.00,10.66–20.16
+Pan2023,20,6.98,6.89,4.31–11.21
+BCI_IV_2b,20,15.23,15.21,6.15–23.73

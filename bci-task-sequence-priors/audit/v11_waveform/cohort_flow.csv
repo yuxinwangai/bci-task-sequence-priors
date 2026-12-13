@@ -1,0 +1,4 @@
+cohort,archive,sha256,source_subjects,source_sessions,source_trials,qc_trials,matched_trials,matched_subjects,complete_paired_subjects,prediction_rows,outer_splits,fits_expected,max_metric_difference
+PhysioNet,BCI_VALID_results_v8_raw.zip,4ae7e0f81b6eea29fdeb6d63e35945c8d9d0300a6670f34b8d5616b449c64a2f,109,327,4918,4385,3954,106,103,71172,15,120,8.675788934486839e-09
+Pan2023,BCI_VALID_results_v9_1_pan.zip,dd1776bf9f88cc385e89954cad1ede3f485119ef399c4dd810bcab1811fde8a0,14,28,3360,3360,3248,14,14,58464,10,80,2.5486909774330435e-07
+BCI_IV_2b,BCI_VALID_results_v10_2b.zip,5e9ec93f3c992cf5541d4b9e5bfad4bc35818cb5a8e29614d4b07759e3a8afcf,9,18,2240,1844,1498,9,9,26964,10,80,6.249296488625156e-07

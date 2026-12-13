@@ -1,0 +1,9 @@
+dataset,version,status,listing_route,listing_commit,listing_sha256,n_paths,prior_errors,error
+nm000135,v1.1.0,listed,version_manifest,,53fae6961d07e03e5606bd97aeb61466b060ca0514d05817c295129bae5c9473,45.0,,
+nm000245,v1.0.2,listed,version_manifest,,728b254981ca39a5ff3dfa83f955bfd9d9ca06d15a936c20d403706dddc9437b,52.0,,
+nm000327,v1.0.0,listed,version_manifest,,c66e0159f87891f06725554097297cfd292b3c94e1f89f0e4f80c29ab6395d89,220.0,,
+nm000291,v1.0.0,listed,version_manifest,,7dc5eac4dfa1bc4babdf9be8957687c03c630558f610af2954bef0f56c3756cf,28.0,,
+nm000306,v1.0.0,failed,,,,,,"manifest: HTTPSConnectionPool(host='data.nemar.org', port=443): Read timed out. (read timeout=12) | v1.0.0: 429 Client Error: Too Many Requests for url: https://api.github.com/repos/nemarDatasets/nm000306/commits/v1.0.0 | 1.0.0: 429 Client Error: Too Many Requests for url: https://api.github.com/repos/nemarDatasets/nm000306/commits/1.0.0 | main: 429 Client Error: Too Many Requests for url: https://api.github.com/repos/nemarDatasets/nm000306/commits/main"
+nm000265,v1.0.3,listed,version_manifest,,854413f67bb25349f9251f4e58b0b1189026d5b705ea851ae6b69e3e93550b12,126.0,,
+nm000315,v1.0.0,failed,,,,,,"manifest: HTTPSConnectionPool(host='data.nemar.org', port=443): Read timed out. (read timeout=12) | v1.0.0: 429 Client Error: Too Many Requests for url: https://api.github.com/repos/nemarDatasets/nm000315/commits/v1.0.0 | 1.0.0: 429 Client Error: Too Many Requests for url: https://api.github.com/repos/nemarDatasets/nm000315/commits/1.0.0 | main: 429 Client Error: Too Many Requests for url: https://api.github.com/repos/nemarDatasets/nm000315/commits/main"
+nm000145,v1.0.1,listed,version_manifest,,6f5e67d157cacec2cb28c8d1219037289a0d7c57a00aad83c635aa7d47182691,10.0,,

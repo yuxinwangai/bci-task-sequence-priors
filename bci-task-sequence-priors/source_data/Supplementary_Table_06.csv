@@ -1,0 +1,11 @@
+﻿Accession / phase,Route,IDs,Records,BA (%),Log-score gain
+nm000158 / all,All,46,46,100.00,0.9842
+nm000158 / all,Pinned only,42,42,100.00,0.9827
+nm000250 / all,All,87,515,67.97,0.0875
+nm000250 / all,Pinned only,87,492,68.02,0.0869
+nm000329 / all,All,16,106,75.25,0.1364
+nm000329 / all,Pinned only,16,100,75.17,0.1321
+nm000338 / test,All,54,107,77.63,0.2527
+nm000338 / train,All,54,108,89.67,0.4990
+nm000338 / test,Pinned only,54,100,76.70,0.2439
+nm000338 / train,Pinned only,54,102,90.57,0.5312

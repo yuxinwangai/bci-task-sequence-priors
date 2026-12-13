@@ -1,0 +1,12 @@
+{
+  "seed": 20261203,
+  "permutations": 999,
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "inputs": {
+    "BCI_VALID_results_v3.zip": "5c6facc71fb9cfed4d106601a4fc8f76eb01e9645cc0f03b7ca70847d2cb6c89",
+    "BCI_VALID_results_v2.zip": "5615ae16fc6b8f78713a41df0b0260f00df512e38552162254b751e2713df1e8",
+    "BCI_VALID_V6_extended_results.zip": "16bbc7a3ca9cb7e7c16d2c077377068307cb17314ad7ca72c95fe573d6641f00"
+  }
+}

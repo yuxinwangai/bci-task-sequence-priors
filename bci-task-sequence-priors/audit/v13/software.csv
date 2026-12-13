@@ -1,0 +1,4 @@
+cohort,python,numpy,mne,torch
+PhysioNet,"3.13.8 (v3.13.8:a15ae614deb, Oct  7 2025, 08:28:01) [Clang 16.0.0 (clang-1600.0.26.6)]",2.5.5,1.13.2,2.15.0
+Pan2023,"3.13.8 (v3.13.8:a15ae614deb, Oct  7 2025, 08:28:01) [Clang 16.0.0 (clang-1600.0.26.6)]",2.5.5,not recorded,2.15.0
+BCI_IV_2b,"3.13.8 (v3.13.8:a15ae614deb, Oct  7 2025, 08:28:01) [Clang 16.0.0 (clang-1600.0.26.6)]",2.5.5,1.13.2,2.15.0
